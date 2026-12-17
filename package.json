@@ -1,0 +1,19 @@
+{
+  "name": "chai-aur-code-project(2)",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhirnarang77845-ops/chai-backend-project.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abhirnarang77845-ops/chai-backend-project/issues"
+  },
+  "homepage": "https://github.com/abhirnarang77845-ops/chai-backend-project#readme"
+}
